@@ -160,17 +160,6 @@
 
 <br/>
 
-## 🏆 Honors & Awards
-
-| Date | Achievement | Organization |
-| :---: | :--- | :--- |
-| 2025.11 | 🥇 전공역량 경진대회 최우수상 · 글다 | 가톨릭대학교 |
-| 2024.10 | 🥇 GGUM 해커톤 최우수상 · EGG | 가톨릭대학교 |
-
-<sub>두 수상 모두 팀 프로젝트로 참여했습니다.</sub>
-
-<br/>
-
 ## 🌱 Currently Exploring
 
 | | Area | Exploring |
