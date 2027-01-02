@@ -100,7 +100,7 @@
 
 <div align="center">
   <img
-    src="./assets/3d-keycaps.svg"
+    src="./assets/3d-keycaps-tech.svg"
     width="860"
     alt="Java, Spring Boot, MySQL, Python, React, Next.js, TypeScript"
   />
