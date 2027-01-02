@@ -99,7 +99,11 @@
 ## 🎹 Tech Stack
 
 <div align="center">
-  <img src="./assets/3d-keycaps.svg" width="760" alt="3D Skill Keycaps" />
+  <img
+    src="./assets/3d-keycaps.svg"
+    width="860"
+    alt="Java, Spring Boot, MySQL, Python, React, Next.js, TypeScript"
+  />
 </div>
 
 <br/>
